@@ -10,3 +10,4 @@
 
 6) [To'lov_hujjatlari_TT (v.1).doc](https://github.com/user-attachments/files/35498063/To.lov_hujjatlari_TT.v.1.doc)
 
+7) [Tolov_hujjatlari_TT.v.2.doc](https://github.com/user-attachments/files/35499052/Tolov_hujjatlari_TT.v.2.doc)
