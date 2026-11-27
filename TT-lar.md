@@ -7,3 +7,6 @@
 4) [Chop_etish_shablonlarini_boshqarish_moduli_TT (v.2).doc](https://github.com/user-attachments/files/35464091/Chop_etish_shablonlarini_boshqarish_moduli_TT.v.2.doc)
 
 5) [To'lov_hujjatlari_TT.doc](https://github.com/user-attachments/files/35463586/To.lov_hujjatlari_TT.doc)
+
+6) [To'lov_hujjatlari_TT (v.1).doc](https://github.com/user-attachments/files/35498063/To.lov_hujjatlari_TT.v.1.doc)
+
