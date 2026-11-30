@@ -1,3 +1,6 @@
+
+[pc-module (10).html](https://github.com/user-attachments/files/35610926/pc-module.10.html)
+[PRD-Xalqaro_individual_karta.doc](https://github.com/user-attachments/files/35610929/PRD-Xalqaro_individual_karta.doc)
 [SQB Serverlar konfifuratsiyasi.xlsx](https://github.com/user-attachments/files/35605498/SQB.Serverlar.konfifuratsiyasi.xlsx)
 
 2) 
