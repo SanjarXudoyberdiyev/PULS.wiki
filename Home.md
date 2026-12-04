@@ -4,3 +4,5 @@
 
 Интеграция архитектураси.
 Ташқи тизимлар билан алоқа тартиби: юбориш ва олиш, timeout, қайта уриниш, хато ва узилишлар, сўров икки марта бажарилмаслиги.
+
+[SQB PULSE — Integratsiya arxitekturasi.docx](https://github.com/user-attachments/files/35855197/SQB.PULSE.Integratsiya.arxitekturasi.docx)
