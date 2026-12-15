@@ -11,3 +11,7 @@
 4) [preview.pdf](https://github.com/user-attachments/files/36372843/preview.pdf)
 [SQB-Business_CI-CD_1.3-band_hisobot.docx](https://github.com/user-attachments/files/36374452/SQB-Business_CI-CD_1.3-band_hisobot.docx)
 
+5) 
+[7.3.docx](https://github.com/user-attachments/files/36376691/7.3.docx)
+
+
