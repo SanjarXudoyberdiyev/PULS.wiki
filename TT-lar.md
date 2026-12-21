@@ -12,5 +12,6 @@
 
 7) [Tolov_hujjatlari_TT.v.2.doc](https://github.com/user-attachments/files/35499052/Tolov_hujjatlari_TT.v.2.doc)
 
-8) [TT_Lokalizatsiya.doc](https://github.com/user-attachments/files/36641461/TT_Lokalizatsiya.doc)
+8) [TT_Lokalizatsiya.doc](https://github.com/user-attachments/files/36641461/TT_Lokalizatsiya.doc)  [PRD_Lokalizatsiya.docx](https://github.com/user-attachments/files/36644025/PRD_Lokalizatsiya.docx)
+
 
