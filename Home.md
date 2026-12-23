@@ -17,5 +17,10 @@
 [test-ekologiya.txt](https://github.com/user-attachments/files/36706496/test-ekologiya.txt)
 [SQB.pdf](https://github.com/user-attachments/files/36706497/SQB.pdf)
 
+7) 
+[Qishki tatil 4 haftalik 3-sinf 2-VARIANT.docx](https://github.com/user-attachments/files/36743523/Qishki.tatil.4.haftalik.3-sinf.2-VARIANT.docx)
+[Taʼtil topshiriqlari 2.pdf](https://github.com/user-attachments/files/36743539/Ta.til.topshiriqlari.2.pdf)
+
+
 
 
